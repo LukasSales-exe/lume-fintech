@@ -1,0 +1,6 @@
+/* Arquivo de entrada do Tailwind CSS.
+   Gerado em css/tailwind.css com:
+   tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
