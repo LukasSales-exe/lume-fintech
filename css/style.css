@@ -1,0 +1,86 @@
+/* =========================================================
+   Lume — Fintech de organização e controle financeiro
+   Estilos complementares ao Tailwind CSS (identidade visual)
+   ========================================================= */
+
+:root {
+  --lume-ink: #0f2a2c;        /* texto principal / títulos */
+  --lume-dark: #0b2427;       /* cards escuros */
+  --lume-sidebar: #071b1d;    /* menu lateral */
+  --lume-green: #14a073;      /* cor de destaque (receitas, ações) */
+  --lume-green-soft: #e3f5ee; /* fundo de ícones positivos */
+  --lume-red: #d9534f;        /* despesas */
+  --lume-red-soft: #fdecec;   /* fundo de ícones negativos */
+  --lume-bg: #f4f6f5;         /* fundo da aplicação */
+  --lume-border: #e4e9e7;     /* bordas de cards e tabelas */
+}
+
+/* Tipografia padrão do sistema */
+body {
+  font-family: "DM Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: var(--lume-bg);
+  color: var(--lume-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rótulo pequeno em caixa alta usado acima dos títulos ("eyebrow") */
+.eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Padrão de card branco do sistema */
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--lume-border);
+  border-radius: 0.9rem;
+  box-shadow: 0 1px 2px rgba(15, 42, 44, 0.04);
+}
+
+/* Item ativo do menu lateral */
+.nav-link-active {
+  background-color: rgba(20, 160, 115, 0.14);
+  box-shadow: inset 3px 0 0 var(--lume-green);
+  color: #ffffff;
+}
+
+/* Gráfico de linhas: mantém a espessura do traço ao esticar o SVG */
+.chart-line {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart-grid {
+  stroke: var(--lume-border);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Anel do Índice Lume (82 de 100) */
+.score-ring {
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+/* Efeito de hover suave nos atalhos e linhas da lista */
+.hover-lift {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  border-color: var(--lume-green);
+  box-shadow: 0 6px 16px rgba(15, 42, 44, 0.08);
+}
+
+/* Espaço para a barra de navegação inferior no celular */
+@media (max-width: 1023px) {
+  body {
+    padding-bottom: 4.5rem;
+  }
+}
